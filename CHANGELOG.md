@@ -17,6 +17,8 @@ SDK version `vA.B.C` targets gateway version `vA.B.≥0`. See
 - Reject HTTP redirects to prevent credential forwarding.
 - Enforce webhook body limits while streaming bytes and strictly validate HMAC
   encoding. Bind replay-cache keys to authenticated content, not unsigned event IDs.
+- Upgrade Vite to 8.4.4 (CVE-2026-140097) and cross-spawn to 7.1.2
+  (CVE-2026-137199). Both are development dependencies only.
 
 ## [0.1.1] — 2026-05-22
 
